@@ -4,8 +4,12 @@
     {{#each this.linkItems as |linkItem|}}
       <div class="link">
         <a href={{linkItem.url}} target="_blank" rel="noopener noreferrer">
-          <img src={{linkItem.image}} alt={{linkItem.title}} title={{linkItem.title}}>
-          <br>
+          <img
+            src={{linkItem.image}}
+            alt={{linkItem.title}}
+            title={{linkItem.title}}
+          />
+          <br />
           {{linkItem.title}}
         </a>
       </div>
@@ -17,7 +21,12 @@
       <ul>
         {{#each this.docs as |doc|}}
           <li>
-            <p>{{doc.title}}&nbsp;: <a href={{doc.url}} target="_blank" rel="noopener noreferrer">Télécharger</a></p>
+            <p>{{doc.title}}&nbsp;:
+              <a
+                href={{doc.url}}
+                target="_blank"
+                rel="noopener noreferrer"
+              >Télécharger</a></p>
           </li>
         {{/each}}
       </ul>
