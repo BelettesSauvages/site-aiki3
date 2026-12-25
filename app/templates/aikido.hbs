@@ -3,7 +3,7 @@
 
   <h1 class="first">Un peu d'histoire</h1>
   <img
-    src="{{rootURL}}assets/presentation_osensei1.jpg"
+    src="{{root-url}}assets/presentation_osensei1.jpg"
     alt="O'Sensei Ueshiba Morihei"
     title="O'Sensei Ueshiba Morihei"
     width="200px"
@@ -102,7 +102,7 @@
 
   <h1>En conclusion</h1>
   {{!-- <img
-    src="{{rootURL}}assets/presentation_osensei2.jpg"
+    src="{{root-url}}assets/presentation_osensei2.jpg"
     alt="O'Sensei Ueshiba Morihei"
     title="O'Sensei Ueshiba Morihei"
   /> --}}
@@ -140,13 +140,7 @@
   </div>
   <div class="tab-content">
     {{#each this.tabs as |t|}}
-      <dl
-        style={{if
-          (eq this.currentTab t.title)
-          "display:block;"
-          "display:none;"
-        }}
-      >
+      <dl class={{if (eq this.currentTab t.title) "tab-panel active" "tab-panel"}}>
         {{#each t.definitions as |d|}}
           <div class="row">
             <dt><strong>{{d.title}}</strong>:</dt>

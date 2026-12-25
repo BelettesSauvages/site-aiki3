@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 .side-content {
   background-color: $dark-background-color;
   padding: $spacing-lg;
@@ -9,8 +11,7 @@
 
     .sections {
       display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
+      flex-flow: row wrap;
       gap: $spacing-md;
     }
   }
