@@ -1,5 +1,7 @@
+@use "sass:color";
+
 // Colors
-$black: #000000;
+$black: #000;
 $red: #cb3a3a;
 $dark-red: #9a1414;
 $white: #fcfcfc;
@@ -22,7 +24,7 @@ $heading-color: $red;
 // Background Colors
 $base-background-color: $base-gray;
 $dark-background-color: $dark-gray;
-$secondary-background-color: tint($white-gray, 75%);
+$secondary-background-color: color.mix(white, $white-gray, 75%);
 
 // Spacings
 $spacing-xs: 2px;

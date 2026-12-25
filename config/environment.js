@@ -15,12 +15,12 @@ module.exports = function (environment) {
     },
 
     APP: {
-      // Here you can pass flags/options to your application instance
-      // when it is created
+      // Feature flags
+      galleryEnabled: false,
     },
 
     'ember-google-maps': {
-      key: 'AIzaSyDam2nPRQoiGNPRAl1bLWpGTjYacbK2mnM',
+      key: process.env.GOOGLE_MAPS_API_KEY || 'YOUR_API_KEY_HERE',
       language: 'fr',
       region: 'FR',
       protocol: 'https',

@@ -4,14 +4,14 @@
     <h1>Présentation</h1>
     <p>L'Aiki3 est un club d'aïkido à Troyes. Il existe depuis 1993.</p>
     <p>
-      Le groupe se compose d'une dizaine de licenciés de niveaux variés. Certains membres sont encore débutants, 
+      Le groupe se compose d'une dizaine de licenciés de niveaux variés. Certains membres sont encore débutants,
       d'autres ont derrière eux de nombreuses années de pratique.
     </p>
     <p>Les entraînements ont lieu deux à trois fois par semaine dans les salles de combat mises à disposition du groupe.</p>
   </section>
   <section>
     <h1>Enseignement</h1>
-    {{!-- <img src="{{rootURL}}assets/club_mcz.jpg" alt="Michel Czerniak" title="Michel Czerniak"> --}}
+    {{!-- <img src="{{root-url}}assets/club_mcz.jpg" alt="Michel Czerniak" title="Michel Czerniak"> --}}
     <p>Les cours sont assurés par <strong>Michel Czerniak</strong>, ceinture noire 6e Dan, diplômé d'État (Diplôme n° 75970723).</p>
     <p>
       La pratique à l'Aiki3 est essentiellement influencée par l'enseignement de
@@ -22,20 +22,23 @@
       à Vincennes et dans toute la France.
     </p>
   </section>
-  {{!-- <h1>Galerie</h1>
-  <div class="gallery row">
-    <div class="col-12">
-      <PhotoSwipe @items={{this.gallery}} @history={{false}} as |photoSwipe|>
-        {{#each this.gallery as |item index|}}
-          <img
-            src={{item.src}}
-            class="gallery__image{{if (eq index 0) " gallery__image--large"}}"
-            alt={{item.title}}
-            title={{item.title}}
-            {{on 'click' (fn photoSwipe.actions.open (hash index=index))}}
-          >
-        {{/each}}
-      </PhotoSwipe>
+  {{#if this.galleryEnabled}}
+    <h1>Galerie</h1>
+    <div class="gallery row">
+      <div class="col-12">
+        <PhotoSwipe @items={{this.gallery}} @history={{false}} as |photoSwipe|>
+          {{#each this.gallery as |item index|}}
+            {{!-- template-lint-disable no-invalid-interactive --}}
+            <img
+              src={{item.src}}
+              class="gallery__image{{if (eq index 0) " gallery__image--large"}}"
+              alt={{item.title}}
+              title={{item.title}}
+              {{on 'click' (fn photoSwipe.actions.open (hash index=index))}}
+            >
+          {{/each}}
+        </PhotoSwipe>
+      </div>
     </div>
-  </div> --}}
+  {{/if}}
 </div>
