@@ -13,7 +13,7 @@ export default class AikidoController extends Controller {
       .sort()
       .map((title) => {
         let definitions = this.definitions.filter(
-          (def) => def.title.charAt(0) === title
+          (def) => def.title.charAt(0) === title,
         );
         return { title, definitions };
       });

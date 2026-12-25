@@ -26,7 +26,6 @@ export default class PhotoSwipeComponent extends Component {
       ...actionOptions,
     };
 
-    // Clean up previous instance
     if (this.pswp) {
       this.pswp.destroy();
     }

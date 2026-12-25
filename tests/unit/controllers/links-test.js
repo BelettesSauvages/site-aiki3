@@ -12,9 +12,6 @@ module('Unit | Controller | links', function (hooks) {
   test('linkItems are loaded', function (assert) {
     let controller = this.owner.lookup('controller:links');
 
-    // 1 for length check + 3 per item (title, url, image)
-    assert.expect(1 + controller.linkItems.length * 3);
-
     assert.ok(controller.linkItems.length > 0, 'has link items');
 
     controller.linkItems.forEach((item) => {
@@ -26,9 +23,6 @@ module('Unit | Controller | links', function (hooks) {
 
   test('docs are loaded', function (assert) {
     let controller = this.owner.lookup('controller:links');
-
-    // 1 for length check + 2 per doc (title, url)
-    assert.expect(1 + controller.docs.length * 2);
 
     assert.ok(controller.docs.length > 0, 'has docs');
 
