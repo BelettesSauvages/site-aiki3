@@ -32,10 +32,11 @@
     "@ember/optional-features": "^2.2.0",
     "@ember/test-helpers": "^5.2.2",
     "@embroider/macros": "^1.18.1",
+    "@embroider/util": "^1.13.5",
     "@eslint/js": "^9.35.0",
     "@fortawesome/ember-fontawesome": "^3.1.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "@glimmer/component": "^2.0.0",
+    "@glimmer/component": "^1.1.2",
     "@glimmer/tracking": "^1.1.2",
     "acorn-class-fields": "^1.0.0",
     "broccoli-asset-rev": "^3.0.0",
@@ -52,7 +53,7 @@
     "ember-cli-sass": "^10.0.1",
     "ember-cli-sri": "^2.1.1",
     "ember-cli-terser": "^4.0.2",
-    "ember-google-maps": "^8.1.1",
+    "ember-leaflet": "^6.1.0",
     "ember-load-initializers": "^3.0.1",
     "ember-modifier": "^4.2.2",
     "ember-page-title": "^9.0.3",
@@ -68,6 +69,7 @@
     "eslint-plugin-n": "^17.21.3",
     "eslint-plugin-qunit": "^8.2.5",
     "globals": "^15.15.0",
+    "leaflet": "^1.9.4",
     "loader.js": "^4.7.0",
     "photoswipe": "^5.4.4",
     "prettier": "^3.6.2",
@@ -82,7 +84,7 @@
     "webpack": "^5.101.3"
   },
   "engines": {
-    "node": ">= 20.11"
+    "node": ">= 26.0.0"
   },
   "ember": {
     "edition": "octane"

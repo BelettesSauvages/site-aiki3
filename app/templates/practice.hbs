@@ -22,11 +22,21 @@
         <p>Complexe Marcel-ARTELESA</p>
         <p>Rue Raymond Burgard, 10000 Troyes</p>
       </div>
-      <GMap
+      <LeafletMap
         class="map"
-        @center={{hash lat=48.27593407370972 lng=4.067286070993841}}
+        @lat={{48.27593407370972}}
+        @lng={{4.067286070993841}}
         @zoom={{17}}
-      />
+        as |layers|
+      >
+        <layers.tile
+          @url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          @attribution="&copy; OpenStreetMap contributors"
+        />
+        <layers.marker
+          @location={{hash lat=48.27593407370972 lng=4.067286070993841}}
+        />
+      </LeafletMap>
     </div>
     <div class="training-location">
       <div class="info">
@@ -35,11 +45,21 @@
         <p>Complexe Sportif Raymond Laurent</p>
         <p>1 Pl. Charles de Gaulle, 10430 Rosières-prés-Troyes</p>
       </div>
-      <GMap
+      <LeafletMap
         class="map"
-        @center={{hash lat=48.2563114277461 lng=4.064279741443678}}
+        @lat={{48.2563114277461}}
+        @lng={{4.064279741443678}}
         @zoom={{17}}
-      />
+        as |layers|
+      >
+        <layers.tile
+          @url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          @attribution="&copy; OpenStreetMap contributors"
+        />
+        <layers.marker
+          @location={{hash lat=48.2563114277461 lng=4.064279741443678}}
+        />
+      </LeafletMap>
     </div>
   </section>
 

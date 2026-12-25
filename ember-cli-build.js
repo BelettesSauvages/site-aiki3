@@ -4,6 +4,12 @@ const EmberApp = require('ember-cli/lib/broccoli/ember-app');
 
 module.exports = function (defaults) {
   const app = new EmberApp(defaults, {
+    fingerprint: {
+      // ember-leaflet references these images by their plain names at runtime
+      // (L.Icon.Default.imagePath and leaflet.css url()), so they must not be
+      // fingerprinted or the URLs 404 in production builds.
+      exclude: ['assets/images/**'],
+    },
     emberData: {
       deprecations: {
         // New projects can safely leave this deprecation disabled.
@@ -16,6 +22,7 @@ module.exports = function (defaults) {
     // Add options here
   });
 
+  app.import('node_modules/leaflet/dist/leaflet.css');
   app.import('node_modules/photoswipe/dist/photoswipe.css');
   app.import('node_modules/photoswipe/dist/umd/photoswipe.umd.min.js', {
     type: 'vendor',

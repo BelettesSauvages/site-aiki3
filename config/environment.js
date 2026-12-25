@@ -19,18 +19,6 @@ module.exports = function (environment) {
       galleryEnabled: false,
     },
 
-    'ember-google-maps': {
-      key: process.env.GOOGLE_MAPS_API_KEY || 'YOUR_API_KEY_HERE',
-      language: 'fr',
-      region: 'FR',
-      protocol: 'https',
-      version: '3.33',
-      libraries: ['geometry', 'places'],
-      // client: undefined,
-      // channel: undefined,
-      // baseUrl: '//maps.googleapis.com/maps/api/js'
-    },
-
     'sitemap-autogenerator': {},
   };
 
