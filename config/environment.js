@@ -18,8 +18,6 @@ module.exports = function (environment) {
       // Feature flags
       galleryEnabled: false,
     },
-
-    'sitemap-autogenerator': {},
   };
 
   if (environment === 'development') {
