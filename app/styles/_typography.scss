@@ -2,55 +2,86 @@
 
 body {
   color: $base-font-color;
+  font-family: $font-family-base;
+  line-height: $line-height-base;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 h1 {
-  font-size: 1.6em;
+  font-size: 1.8em;
+  font-weight: $font-weight-bold;
   color: $heading-color;
   margin-top: 0;
   margin-bottom: $spacing-md;
+  line-height: $line-height-heading;
+  letter-spacing: -0.01em;
 }
 
 h2 {
-  font-size: 1.2em;
-}
-
-h6 {
-  font-size: 0.75em;
-}
-
-h5 {
-  font-size: 0.85em;
-  margin-top: $spacing-md;
-}
-
-h4 {
-  font-size: 0.95em;
-  margin-top: $spacing-sm;
+  font-size: 1.4em;
+  font-weight: $font-weight-semibold;
+  margin-top: $spacing-lg;
   margin-bottom: $spacing-sm;
+  line-height: $line-height-heading;
 }
 
 h3 {
+  font-size: 1.2em;
+  font-weight: $font-weight-semibold;
+  margin-top: $spacing-md;
+  margin-bottom: $spacing-sm;
+  line-height: $line-height-heading;
+}
+
+h4 {
   font-size: 1.05em;
+  font-weight: $font-weight-semibold;
   margin-top: $spacing-sm;
   margin-bottom: $spacing-sm;
 }
 
+h5 {
+  font-size: 0.9em;
+  font-weight: $font-weight-medium;
+  margin-top: $spacing-md;
+  margin-bottom: $spacing-xs;
+}
+
+h6 {
+  font-size: 0.8em;
+  font-weight: $font-weight-medium;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $base-font-color;
+  opacity: 0.8;
+}
+
 p {
-  margin: 0 0 $spacing-sm;
+  margin: 0 0 $spacing-md;
 }
 
 a {
   color: $action-color;
-  transition: color $base-duration $base-timing;
-  text-decoration: none;
-  font-weight: bold;
+  transition:
+    color $base-duration $base-timing,
+    text-decoration-thickness $base-duration $base-timing;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  font-weight: $font-weight-medium;
 
   &:active,
   &:focus,
   &:hover {
     color: $action-hover-color;
+    text-decoration-thickness: 2px;
   }
+}
+
+strong,
+b {
+  font-weight: $font-weight-semibold;
 }
 
 hr {
@@ -58,5 +89,24 @@ hr {
   border-left: 0;
   border-right: 0;
   border-top: 0;
-  margin: $spacing-md 0;
+  margin: $spacing-lg 0;
+}
+
+// Classes utilitaires pour les titres convertis (préserver l'apparence h1/h2)
+.section-heading {
+  font-size: 1.8em;
+  font-weight: $font-weight-bold;
+  color: $heading-color;
+  margin-top: 0;
+  margin-bottom: $spacing-md;
+  line-height: $line-height-heading;
+  letter-spacing: -0.01em;
+}
+
+.section-subheading {
+  font-size: 1.4em;
+  font-weight: $font-weight-semibold;
+  margin-top: $spacing-lg;
+  margin-bottom: $spacing-sm;
+  line-height: $line-height-heading;
 }

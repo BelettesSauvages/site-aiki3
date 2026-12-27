@@ -2,13 +2,15 @@
 
 // Colors
 $black: #000;
-$red: #cb3a3a;
-$dark-red: #9a1414;
+$red: #ec2027;
+$dark-red: #c41e24;
+$coral: #ff6b6b;
+$coral-light: #f99;
 $white: #fcfcfc;
 $white-gray: #edecec;
 $light-gray: #d3d3d3;
-$base-gray: #333;
-$dark-gray: #121212;
+$base-gray: #181818;
+$dark-gray: #0d0d0d;
 
 // Media
 $screen-size-small-menu: 750px;
@@ -17,8 +19,8 @@ $screen-max-width: 1260px;
 // Font Colors
 $base-font-color: $white-gray;
 $base-font-color-negative: $dark-gray;
-$action-color: $red;
-$action-hover-color: $dark-red;
+$action-color: $coral;
+$action-hover-color: $coral-light;
 $heading-color: $red;
 
 // Background Colors
@@ -56,3 +58,14 @@ $side-media-min-height: 768px; // breakpoint md
 // Gallery
 $gallery-image-height: 150px;
 $gallery-image-big-height: 310px;
+
+// Typography
+$font-family-base:
+  -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue",
+  arial, sans-serif;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$line-height-base: 1.6;
+$line-height-heading: 1.3;

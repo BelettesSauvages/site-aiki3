@@ -16,9 +16,14 @@
     }
   }
 
-  h1 {
+  .year-title {
     color: $white-gray;
+    font-size: 1.8em;
+    font-weight: $font-weight-bold;
+    margin-top: 0;
     margin-bottom: $spacing-lg;
+    line-height: $line-height-heading;
+    letter-spacing: -0.01em;
   }
 
   h2 {

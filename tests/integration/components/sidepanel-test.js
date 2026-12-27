@@ -9,7 +9,7 @@ module('Integration | Component | sidepanel', function (hooks) {
   test('it renders', async function (assert) {
     await render(hbs`<Sidepanel />`);
 
-    assert.dom('h1').includesText('2026-2027');
+    assert.dom('h2.year-title').includesText('2026-2027');
   });
 
   test('it renders training days', async function (assert) {
