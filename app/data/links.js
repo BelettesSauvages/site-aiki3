@@ -23,11 +23,6 @@ export const linkItems = [
     url: 'http://www.yamaguchi-aikido.com/html/menu.html',
     image: rootURL + 'assets/link_yamaguchi.jpg',
   },
-  {
-    title: 'Site du TOS KARATE-DO',
-    url: 'http://www.toskarate.com',
-    image: rootURL + 'assets/link_toskarate.jpg',
-  },
 ];
 
 export const docs = [
