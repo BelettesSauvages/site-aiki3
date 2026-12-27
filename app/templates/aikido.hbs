@@ -138,26 +138,36 @@
     Engelbeen paru dans la revue "Équilibre".
   </p>
 
-  <h2 class="section-heading">Lexique</h2>
-  <div class="letters">
-    {{#each this.tabs as |t|}}
-      <button type="button" {{on "click" (fn (mut this.currentTab) t.title)}}>
-        {{t.title}}
-      </button>
-    {{/each}}
-  </div>
-  <div class="tab-content">
-    {{#each this.tabs as |t|}}
-      <dl
-        class={{if (eq this.currentTab t.title) "tab-panel active" "tab-panel"}}
-      >
-        {{#each t.definitions as |d|}}
-          <div class="row">
-            <dt><strong>{{d.title}}</strong>:</dt>
-            <dd>{{d.definition}}</dd>
-          </div>
-        {{/each}}
-      </dl>
-    {{/each}}
-  </div>
+  <section class="lexique" id="lexique" aria-labelledby="lexique-title">
+    <h2 class="section-heading" id="lexique-title">Lexique</h2>
+    <div class="letters">
+      {{#each this.tabs as |t|}}
+        <button
+          type="button"
+          class={{if (eq this.currentTab t.title) "active"}}
+          {{on "click" (fn (mut this.currentTab) t.title)}}
+        >
+          {{t.title}}
+        </button>
+      {{/each}}
+    </div>
+    <div class="tab-content">
+      {{#each this.tabs as |t|}}
+        <dl
+          class={{if
+            (eq this.currentTab t.title)
+            "tab-panel active"
+            "tab-panel"
+          }}
+        >
+          {{#each t.definitions as |d|}}
+            <div class="row">
+              <dt><strong>{{d.title}}</strong> :</dt>
+              <dd>{{d.definition}}</dd>
+            </div>
+          {{/each}}
+        </dl>
+      {{/each}}
+    </div>
+  </section>
 </div>

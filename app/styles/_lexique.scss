@@ -10,6 +10,38 @@
   .nav-tabs {
     margin-bottom: $spacing-md;
   }
+
+  .letters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+
+    button {
+      display: inline-block;
+      padding: $spacing-sm $spacing-md;
+      border: $base-border;
+      border-radius: 4px;
+      appearance: none;
+      background-color: transparent;
+      color: $base-font-color;
+      cursor: pointer;
+      font: inherit;
+      font-weight: $font-weight-bold;
+
+      &:hover,
+      &:focus {
+        background-color: $action-hover-color;
+        border-color: $action-hover-color;
+        color: $dark-gray;
+      }
+
+      &.active {
+        background-color: $action-color;
+        border-color: $action-color;
+        color: $dark-gray;
+      }
+    }
+  }
 }
 
 .tab-panel {
